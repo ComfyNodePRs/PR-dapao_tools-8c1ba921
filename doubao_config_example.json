@@ -1,0 +1,16 @@
+{
+  "base_url": "https://ark.cn-beijing.volces.com/api/v3",
+  "default_model": "doubao-seed-1-6",
+  "timeout": 60,
+  "description": "豆包图片反推节点配置文件示例",
+  
+  "说明": {
+    "配置方法": "将此文件重命名为 doubao_config.json 即可生效",
+    "base_url": "火山引擎API地址，一般不需要修改",
+    "default_model": "默认使用的模型名称",
+    "timeout": "API请求超时时间（秒）",
+    "注意": "API Key 和 Endpoint ID 直接在节点中配置，不建议写在配置文件中"
+  }
+}
+
+

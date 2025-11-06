@@ -1,0 +1,98 @@
+# ========================================
+# Janus 图像反推提示词节点 - 依赖包列表
+# 炮老师的小课堂
+# ========================================
+
+# 基础深度学习框架
+# PyTorch - 深度学习框架（根据你的CUDA版本选择合适的版本）
+# 访问 https://pytorch.org/ 获取适合你系统的安装命令
+torch>=2.0.0
+torchvision>=0.15.0
+
+# Transformers - HuggingFace 模型库
+# 用于加载和运行大语言模型
+transformers>=4.37.0
+
+# 图像处理库
+# Pillow - Python 图像处理库
+Pillow>=10.0.0
+
+# 数组和张量处理
+# NumPy - 科学计算基础库
+numpy>=1.24.0
+
+# HTTP 请求库
+# Requests - 用于API调用（豆包图片反推节点需要）
+requests>=2.28.0
+
+# Janus 模型核心依赖
+# 直接从 GitHub 安装 Janus 官方库
+# 如果下面的安装失败，请手动执行：
+# pip install git+https://github.com/deepseek-ai/Janus.git
+git+https://github.com/deepseek-ai/Janus.git
+
+# HuggingFace Hub - 用于下载模型
+# 如果需要从 HuggingFace 下载模型
+huggingface-hub>=0.20.0
+
+# 加速库（可选，但推荐）
+# Accelerate - 用于模型加速和优化
+accelerate>=0.25.0
+
+# SentencePiece - 某些模型的分词器依赖
+sentencepiece>=0.1.99
+
+# Safetensors - 更安全的模型权重格式
+safetensors>=0.4.0
+
+# 其他可能需要的依赖
+# Einops - 张量操作库
+einops>=0.7.0
+
+# ========================================
+# 安装说明：
+# 
+# 1. 基础安装（推荐）：
+#    pip install -r requirements.txt
+#
+# 2. 如果上述命令失败，请分步安装：
+#    
+#    步骤 1 - 安装 PyTorch（根据你的系统选择）：
+#    # CUDA 11.8
+#    pip install torch torchvision --index-url https://download.pytorch.org/whl/cu118
+#    
+#    # CUDA 12.1
+#    pip install torch torchvision --index-url https://download.pytorch.org/whl/cu121
+#    
+#    # CPU 版本（不推荐，速度很慢）
+#    pip install torch torchvision --index-url https://download.pytorch.org/whl/cpu
+#
+#    步骤 2 - 安装其他依赖：
+#    pip install transformers pillow numpy huggingface-hub accelerate sentencepiece safetensors einops
+#
+#    步骤 3 - 安装 Janus：
+#    pip install git+https://github.com/deepseek-ai/Janus.git
+#
+# 3. 国内用户加速（使用清华镜像）：
+#    pip install -r requirements.txt -i https://pypi.tuna.tsinghua.edu.cn/simple
+#
+# ========================================
+# 模型下载说明（v1.2+ 智能下载）：
+#
+# ✨ 新版本自动下载到本地目录：
+# 选择模型后，如果本地不存在，会自动下载到：
+# ComfyUI/models/LLM/Janus-Pro-1B/  （1B 模型）
+# ComfyUI/models/LLM/Janus-Pro-7B/  （7B 模型）
+#
+# 优势：
+# - 本地存储，离线可用
+# - 多项目共享，不重复下载
+# - 管理方便，目录清晰
+#
+# 手动下载（可选）：
+# 如果网络不好，也可以手动下载后放到上述目录：
+# https://huggingface.co/deepseek-ai/Janus-Pro-1B
+# https://huggingface.co/deepseek-ai/Janus-Pro-7B
+#
+# ========================================
+
